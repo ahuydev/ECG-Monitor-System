@@ -1,0 +1,16 @@
+../Queue/Src/cQueue.c:85:33:q_init	32	static
+../Queue/Src/cQueue.c:111:36:q_init_static	32	static
+../Queue/Src/cQueue.c:135:31:q_kill	24	static
+../Queue/Src/cQueue.c:142:31:q_flush	16	static
+../Queue/Src/cQueue.c:150:31:q_push	48	static
+../Queue/Src/cQueue.c:184:31:q_pop	48	static
+../Queue/Src/cQueue.c:214:31:q_peek	32	static
+../Queue/Src/cQueue.c:244:31:q_drop	40	static
+../Queue/Src/cQueue.c:269:31:q_peekIdx	48	static
+../Queue/Src/cQueue.c:296:31:q_peekPrevious	24	static
+../Queue/Src/cQueue.c:306:31:q_isInitialized	24	static
+../Queue/Src/cQueue.c:309:35:q_sizeof	16	static
+../Queue/Src/cQueue.c:312:31:q_isEmpty	24	static
+../Queue/Src/cQueue.c:315:31:q_isFull	24	static
+../Queue/Src/cQueue.c:318:35:q_getCount	24	static
+../Queue/Src/cQueue.c:321:35:q_getRemainingCount	16	static

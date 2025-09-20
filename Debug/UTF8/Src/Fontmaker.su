@@ -1,0 +1,4 @@
+../UTF8/Src/Fontmaker.c:1671:10:FontMakerUTF8_GetAddr	24	static
+../UTF8/Src/Fontmaker.c:1707:15:FontMakerRead_font	40	static
+../UTF8/Src/Fontmaker.c:1718:10:UserMakerUTF8_GetAddr	32	static
+../UTF8/Src/Fontmaker.c:1754:15:UserMakerRead_font	40	static

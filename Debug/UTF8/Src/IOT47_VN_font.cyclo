@@ -1,0 +1,3 @@
+../UTF8/Src/IOT47_VN_font.c:1012:15:UTF8_GetAddr	7
+../UTF8/Src/IOT47_VN_font.c:1051:10:read_font_min	1
+../UTF8/Src/IOT47_VN_font.c:1056:15:read_font16	2
